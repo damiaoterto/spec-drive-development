@@ -1,0 +1,18 @@
+feature: "<feature-name>"
+type: "feature" # feature | bugfix
+risk: "medium" # low | medium | high
+bdd_lite: false
+phase: "requirements" # requirements | design | tasks | executing | completed
+created_at: "<ISO-8601-date>"
+last_updated: "<ISO-8601-date>"
+current_wave: 1
+last_task: null # Updated with { task, implemented_at, wave, files_changed, validation, summary }
+history: []
+# Example history entry:
+# - task: "Task 1.1: Configure input DTO"
+#   date: "YYYY-MM-DDTHH:mm:ssZ"
+#   wave: 1
+#   files_changed:
+#     - "src/dto/create-order.dto.ts"
+#   validation: "npm run test:unit test/dto.spec.ts"
+#   how_it_was_done: "Created DTO with class-validator validations guaranteeing required fields."
