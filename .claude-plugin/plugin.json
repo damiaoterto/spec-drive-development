@@ -1,0 +1,23 @@
+{
+  "name": "spec-driven-dev",
+  "displayName": "Spec-Driven Development Pro",
+  "version": "3.1.0",
+  "description": "Lean Spec-Driven Development: EARS requirements, shortest working diff, zero-rework pre-mortems, wave-based execution, deterministic spec validation, and an optional business-discovery panel of specialist subagents.",
+  "author": {
+    "name": "Francisco"
+  },
+  "license": "MIT",
+  "keywords": [
+    "spec-driven",
+    "sdd",
+    "planning",
+    "ears",
+    "lean",
+    "tdd",
+    "subagents",
+    "business-rules"
+  ],
+  "commands": "./commands",
+  "skills": "./skills",
+  "hooks": "./hooks/hooks.json"
+}
