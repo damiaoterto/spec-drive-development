@@ -1,0 +1,10 @@
+last_updated: "2026-12-13T00:00:00Z"
+features:
+  - name: "improve-plugin-v3"
+    directory: "specs/improve-plugin-v3"
+    type: "feature"
+    status: "completed"
+    created_at: "2026-12-13T00:00:00Z"
+    last_implemented_at: "2026-12-13T00:00:00Z"
+    last_task: "Task 4.1: Dogfood, validar exemplo e revisar BDD-lite"
+    summary: "Evoluiu a skill/plugin para v3, com BDD-lite opcional, scripts determinísticos, referências progressivas e distribuição Claude Code."
