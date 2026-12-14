@@ -1,0 +1,10 @@
+feature: "export-csv-report"
+type: "feature"
+risk: "low"
+bdd_lite: false
+phase: "tasks"
+created_at: "2026-12-13T00:00:00Z"
+last_updated: "2026-12-13T00:00:00Z"
+current_wave: 1
+last_task: null
+history: []
