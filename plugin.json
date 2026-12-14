@@ -1,0 +1,14 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "spec-driven-dev",
+  "displayName": "Spec-Driven Development Pro",
+  "version": "3.1.0",
+  "description": "Lean Spec-Driven Development: shortest working diff, zero-rework pre-mortems, EARS requirements, optional BDD-lite examples (no Cucumber), deterministic validation, wave-based execution, and an optional business-discovery panel of specialist subagents.",
+  "suggestedPrompts": [
+    "/sdd Plan feature: ",
+    "/sdd Quick spec: ",
+    "/sdd Fix bug: ",
+    "/sdd Execute tasks for: ",
+    "/sdd Discover business rules for: "
+  ]
+}
