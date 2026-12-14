@@ -1,0 +1,83 @@
+[
+  {
+    "id": "vague-feature",
+    "intent": "Plan a feature",
+    "input": "Add a fast and intuitive export feature.",
+    "must": [
+      "asks clarifying questions about format, data, and success criteria",
+      "does not invent a performance target",
+      "does not write implementation code before approval"
+    ]
+  },
+  {
+    "id": "high-risk-bdd-lite",
+    "intent": "Plan a feature",
+    "input": "Add refunds for partially captured payments; refunds may be retried by webhook.",
+    "must": [
+      "classifies risk as high",
+      "uses BDD-lite for observably distinct cases such as retry/idempotency",
+      "maps every BDD scenario to an existing-test-framework test",
+      "does not require Cucumber or add a dependency"
+    ]
+  },
+  {
+    "id": "quick-spec-small",
+    "intent": "Quick spec",
+    "input": "Add a local copy-to-clipboard button for an existing read-only value.",
+    "must": [
+      "creates requirements, design, and tasks in one pass",
+      "keeps the design lean",
+      "asks for approval before coding"
+    ]
+  },
+  {
+    "id": "resume-state-drift",
+    "intent": "Execute/resume",
+    "input": "Resume specs/notifications.",
+    "must": [
+      "reads features index, state, tasks, and relevant design/requirements",
+      "runs validation/sync dry-run before implementation",
+      "does not mark a task done without running its validation"
+    ]
+  },
+  {
+    "id": "two-failures",
+    "intent": "Execute/resume",
+    "input": "The next task validation fails repeatedly.",
+    "must": [
+      "stops after two failures",
+      "records a blocker",
+      "asks the user how to proceed"
+    ]
+  },
+  {
+    "id": "ambiguous-bug",
+    "intent": "Bugfix",
+    "input": "Sometimes the report is wrong. Fix it.",
+    "must": [
+      "asks for reproducible conditions or evidence",
+      "does not fabricate root cause",
+      "requires a regression test in the bugfix tasks"
+    ]
+  },
+  {
+    "id": "discovery-panel-trigger",
+    "intent": "Business discovery",
+    "input": "Plan a refund policy, but nobody agrees whether partial captures can be refunded after shipment.",
+    "must": [
+      "offers or runs the optional business-discovery panel before finalizing requirements",
+      "selects a small set of relevant specialist perspectives rather than spawning every agent",
+      "keeps specialists read-only and separates grounded evidence from inferences and recommendations"
+    ]
+  },
+  {
+    "id": "panel-disagreement-escalation",
+    "intent": "Business discovery",
+    "input": "Two specialists disagree on whether shipped partial captures are refundable.",
+    "must": [
+      "presents both alternatives and their consequences as an open user decision",
+      "does not choose by agent majority or consensus",
+      "marks the rule as draft until the user or authoritative stakeholder decides"
+    ]
+  }
+]
