@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run script tests
+        run: npm test
+      - name: Validate example spec
+        run: node skills/sdd-planner/scripts/validate-spec.js skills/sdd-planner/examples/mini-feature
+      - name: Check plugin JSON
+        run: node -e "JSON.parse(require('fs').readFileSync('plugin.json')); JSON.parse(require('fs').readFileSync('.claude-plugin/plugin.json')); JSON.parse(require('fs').readFileSync('hooks/hooks.json'))"
