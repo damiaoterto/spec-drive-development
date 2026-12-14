@@ -1,0 +1,11 @@
+# Central registry of project features and specifications
+last_updated: "<ISO-8601-timestamp>"
+features:
+  - name: "<feature-name>"
+    directory: "specs/<feature-name>"
+    type: "feature" # feature | bugfix
+    status: "in_progress" # planning | in_progress | completed
+    created_at: "<ISO-8601-timestamp>"
+    last_implemented_at: "<ISO-8601-timestamp>"
+    last_task: "Task X.Y: <Last executed task name>"
+    summary: "<Succinct summary of what was implemented in this feature>"
