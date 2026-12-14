@@ -1,0 +1,11 @@
+{
+  "name": "spec-driven-dev",
+  "version": "3.1.0",
+  "description": "Lean Spec-Driven Development plugin: EARS requirements, shortest working diff, deterministic validation, wave-based execution, and an optional business-discovery panel.",
+  "type": "commonjs",
+  "private": true,
+  "scripts": {
+    "test": "node skills/sdd-planner/scripts/test-compute-waves.js && node skills/sdd-planner/scripts/test-validate-spec.js && node skills/sdd-planner/scripts/test-scaffold.js && node skills/sdd-planner/scripts/test-sync-state.js && node skills/sdd-planner/scripts/test-evals.js && node skills/sdd-planner/scripts/test-agents.js && node skills/sdd-planner/scripts/validate-spec.js skills/sdd-planner/examples/mini-feature"
+  },
+  "license": "MIT"
+}
